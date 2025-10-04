@@ -1,0 +1,4 @@
+function now() { [native code] } is a GETfunction now() { [native code] } is a GETfunction now() { [native code] } is a GET 
+function now() { [native code] } is a GET 
+function now() { [native code] } is a GET 
+function now() { [native code] } is a GET 
